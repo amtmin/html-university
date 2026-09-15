@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Иванов Боб - личная страница</title>
+    <style>
+
+        body{
+            background-color: #f4f6f8;    /* цвет фона страницы */
+            color:#222222;                /* цвет текста по умолчанию (наследуется потомками) */
+            font-family: Arial, sans-serif; /* шрифт: Arial, если нет - любой без засечек */
+            font-size: 16px;                /* базовый размер шрифта */
+            line-height: 1.5;               /* межстрочный интервал: 1.5 от размера шрифта */
+            margin: 0;                      /* внешний отступ. Одно значение = со всех сторон. */
+            padding: 0;                     /* внутренний отступ (от края элемента до содержимого). */
+        }
+
+        h1{
+            color:#1a4d8f;
+            font-size: 36px;
+            margin-bottom: 4px;           /* только снизу */
+        }
+
+        h2{
+            color: #2c6cb0;
+            font-size: 24px;
+            margin-top: 24px;             /* только сверху */
+            margin-bottom: 8px;           /* только снизу */
+        }
+
+        p{
+            font-size: 16px;
+            margin: 8px 0;                /* 8px - верх и низ, 0 - лево и право */
+        }
+
+        a{
+            color: #c0392b;
+            text-decoration: none;        /* убрать подчёркивание ссылок */
+        }
+
+        a:hover{
+            text-decoration: underline;   /* :hover - состояние при наведении мыши */
+        }
+
+        img{
+            width: 400px;
+            height: auto;                 /* высота подстраивается, пропорции сохраняются */
+            border-radius: 8px;           /* скругление углов */
+            display: block;               /* из строчного в блочный - чтобы не было зазора снизу */
+            margin: 12px 0;
+        }
+
+        ul, ol{
+            margin: 8px 0;
+            padding-left: 24px;           /* отступ слева, чтобы маркеры списка не вылезали */
+        }
+
+        li{
+            margin-bottom: 4px;
+        }
+
+        footer{
+            color: #777777;
+            font-size: 14px;
+            text-align: center;           /* выравнивание содержимого по центру */
+            padding: 16px 0;
+        }
+
+        .skills{
+            background-color: #eaf2fb;
+            border-left: 4px solid #2c6cb0; /* граница только слева: 4px, сплошная, синяя */
+            padding: 16px 20px;            /* верх/низ 16, лево/право 20 */
+            margin: 20px 0;
+            border-radius: 6px;
+        }
+
+        .skills section{
+            display: inline-block;         /* блочный, но может стоять в строке рядом с другими */
+            width: 45%;                    /* чтобы две секции поместились в ряд */
+            vertical-align: top;           /* выравнивание по верхнему краю, а не по базовой линии */
+        }
+
+        a.link{
+            background-color: #c0392b;
+            color: #ffffff;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        a.link:hover{
+            background-color: #a93226;
+            text-decoration: none;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- header - семантическая «шапка» страницы -->
+    <header>
+        <h1>Иванов Боб</h1>
+        <h2>Начинающий программист</h2>
+
+        <img src="https://img.freepik.com/premium-photo/information-laptop-reading-three-young-students-are-outside-university-outdoors_146671-109793.jpg?semt=ais_hybrid&w=740&q=80" 
+             alt="Трое студентов за ноутбуком">
+    </header>
+
+    <!-- main - основное содержимое. Один на страницу -->
+    <main>
+
+        <!-- section — смысловой раздел -->
+        <section>
+            <h2>Обо мне</h2>
+            <p>Я - Боб, и я хочу стать <b>программистом!</b></p>
+            <p>Я уже зарегистрирован на 
+                <a href="https://github.com/" class="link">GitHub</a>,
+                а так же на 
+                <a href="https://leetcode.com/" class="link">LeetCode</a>!
+            </p>
+            <p>В будущем я хочу стать профессионалом в сфере <b>IT</b>.</p>
+        </section>
+
+        <!-- div - группировка. class="skills" вешает общий стиль на оба раздела сразу -->
+        <div class="skills">
+
+            <section>
+                <h2>Hard-скиллы</h2>
+                <ul>
+                    <li>Знание английского языка на уровне B2.</li>
+                    <li>Начальный уровень Python:
+                        <ol>
+                            <li>Базовые знания о синтаксисе, переменных;</li>
+                            <li>базовые знания о циклах while, for;</li>
+                            <li>базовые структуры данных.</li>
+                        </ol>  
+                    </li>
+                    <li>Пройдены дополнительные курсы по математическому анализу.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Soft-скиллы</h2>
+                <ul>
+                    <li>Готов обучаться.</li>
+                    <li>Положительно отношусь к работе в команде.</li>
+                    <li>Целеустремленный!</li>
+                </ul>
+            </section>
+
+        </div>
+        
+        <section>
+            <h2>Увлечения</h2>
+            <p>Занимаюсь большим теннисом, люблю гулять и проводить время с друзьями. 
+                Самостоятельно изучаю Python в 
+                <a href="https://www.youtube.com/playlist?list=PLDyJYA6aTY1lPWXBPk0gw6gR8fEtPDGKa">школе ItProger</a> 
+                на YouTube.
+            </p>
+        </section>
+
+        <section>
+            <h2>Контакты</h2>
+            <p>Со мной можно связаться в:</p>
+            <ul>
+                <li><a href="https://web.telegram.org" class="link">Телеграм</a></li>
+                <li><a href="https://vk.ru" class="link">ВКонтакте</a></li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- footer - семантический «подвал» страницы -->
+    <footer>
+        <p>© Иванов Боб, 2026</p>
+    </footer>
+
+</body>
+
+</html>
