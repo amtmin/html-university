@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практика - структура сайта</title>
+    <style>
+        /* html и body на всю высоту окна, без отступов - чтобы таблица прилипла к краям */
+        html, body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;                /* таблица на всю ширину окна */
+            height: 100vh;              /* vh - высота окна браузера. 100vh = весь экран */
+        }
+
+        td {
+            border: 1px solid #555555;
+            padding: 10px;
+            vertical-align: top;
+        }
+
+        /* Шапка и подвал - по 10% высоты таблицы */
+        .header, .footer {
+            height: 10%;
+        }
+
+        /* Сайдбар - узкий (20% ширины) */
+        .sidebar {
+            width: 20%;
+        }
+
+        /* Контент - широкий (80% ширины) */
+        .content {
+            width: 80%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <table>
+        <!-- Шапка на всю ширину -->
+        <tr>
+            <td colspan="2" class="header">Cell 1</td>
+        </tr>
+
+        <!-- Основная строка: узкий сайдбар + широкий контент -->
+        <tr>
+            <td class="sidebar">Cell 1</td>
+            <td class="content">Cell 2</td>
+        </tr>
+
+        <!-- Подвал на всю ширину -->
+        <tr>
+            <td colspan="2" class="footer">Cell 1</td>
+        </tr>
+    </table>
+
+</body>
+
+</html>

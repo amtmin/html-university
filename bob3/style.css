@@ -1,0 +1,152 @@
+body {
+    /* background-color - базовый цвет фона. background-image с градиентом рисует диагональные полоски поверх цвета */
+    background-color: #f3faf4;
+    background-image: repeating-linear-gradient(
+        45deg,
+        rgba(168, 228, 160, 0.18) 0px,
+        rgba(168, 228, 160, 0.18) 2px,
+        transparent 2px,
+        transparent 18px
+    );
+    color: #2b3327;                   /* тёмно-зелёный, читаемый на светлом фоне */
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: #1E5945;
+    font-size: 36px;
+    margin-bottom: 4px;
+}
+
+h2 {
+    color: #1E5945;
+    font-size: 24px;
+    margin-top: 24px;
+    margin-bottom: 8px;
+}
+
+p {
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+a {
+    color: #30BA8F;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+img {
+    width: 400px;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+    margin: 12px auto;               /* auto по бокам центрирует картинку */
+    border: 3px solid #A8E4A0;       /* рамка вокруг фото */
+}
+
+ul, ol {
+    margin: 8px 0;
+    padding-left: 24px;
+}
+
+li {
+    margin-bottom: 4px;
+}
+
+footer {
+    color: #343B29;
+    font-size: 14px;
+    text-align: center;
+    padding: 16px 0;
+    border-top: 2px solid #A8E4A0;
+    margin-top: 32px;
+}
+
+/* #top - селектор по id. Применяется только к элементу с id="top" */
+#top {
+    text-align: center;              /* центрирует текст и inline-элементы внутри шапки */
+    border-bottom: 3px solid #A8E4A0;
+    padding: 24px 16px;
+    background-color: rgba(168, 228, 160, 0.25);
+}
+
+/* main section - все секции внутри main получают отступ слева и справа */
+main section {
+    padding-left: 32px;
+    padding-right: 32px;
+}
+
+.skills {
+    background-color: rgba(168, 228, 160, 0.35);
+    border-left: 4px solid #30BA8F;
+    padding: 16px 20px;
+    margin: 20px 32px;
+    border-radius: 6px;
+    display: flex;                   /* гибкий контейнер: дочерние элементы выстраиваются в ряд */
+    gap: 24px;                       /* отступ между детьми внутри flex-контейнера */
+}
+
+.skills section {
+    flex: 1;                         /* обе секции делят ширину поровну */
+    padding-left: 0;                 /* сбрасываем padding-left, унаследованный от main section */
+    padding-right: 0;
+}
+
+a.link {
+    background-color: #1E5945;
+    color: #ffffff;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+a.link:hover {
+    background-color: #30BA8F;       /* при наведении фон светлеет */
+    text-decoration: none;
+}
+
+/* table - контейнер таблицы */
+table {
+    border-collapse: collapse;       /* убирает двойные границы между ячейками */
+    width: 100%;
+    margin: 20px auto;
+}
+
+/* caption - заголовок таблицы, всегда первым элементом внутри table */
+caption {
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 8px;
+    text-align: left;
+    color: #1E5945;
+}
+
+/* th - ячейки-заголовки (шапка) */
+th {
+    border: 1px solid #1E5945;
+    padding: 10px;
+    background-color: #1E5945;
+    color: #ffffff;
+    text-align: left;
+}
+
+/* td - обычные ячейки данных */
+td {
+    border: 1px solid #A8E4A0;
+    padding: 10px;
+    text-align: left;
+}
+
+/* nth-child(even) - псевдокласс, выбирает чётные строки внутри tbody. Даёт чередование фона («зебра») */
+tbody tr:nth-child(even) {
+    background-color: rgba(168, 228, 160, 0.25);
+}

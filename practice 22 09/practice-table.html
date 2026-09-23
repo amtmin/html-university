@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практика - таблица</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            margin: 20px;
+        }
+
+        table {
+            border-collapse: collapse;   /* убирает двойные границы между ячейками */
+            margin: 0 auto;              /* центрирует таблицу по горизонтали */
+        }
+
+        /* th - ячейки-заголовки. Серый фон, жирный текст, по центру */
+        th {
+            background-color: #d9d9d9;
+            border: 1px solid #555555;
+            padding: 8px 12px;
+            text-align: center;
+            vertical-align: middle;      /* выравнивание по вертикали: по центру ячейки */
+        }
+
+        /* td - обычные ячейки данных */
+        td {
+            border: 1px solid #555555;
+            padding: 8px 12px;
+            text-align: center;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+
+<body>
+
+    <table>
+        <!-- thead - шапка таблицы. Здесь 3 ряда, потому что есть вложенные подзаголовки -->
+        <thead>
+            <tr>
+                <!-- rowspan="3" - ячейка растягивается вниз на 3 строки (занимает все 3 ряда шапки) -->
+                <th rowspan="3">Ученик</th>
+                <th rowspan="3">Рост, см</th>
+                <th rowspan="3">Вес, кг</th>
+                <!-- colspan="4" - ячейка растягивается вправо на 4 столбца -->
+                <th colspan="4">Упражнение</th>
+            </tr>
+            <tr>
+                <!-- эти две ячейки делят 4 столбца под "Упражнение" пополам: по 2 столбца каждая -->
+                <th colspan="2">Прыжок в длину с места</th>
+                <th colspan="2">Бег на 1000 м</th>
+            </tr>
+            <tr>
+                <!-- третий ряд шапки: подзаголовки под прыжком и бегом -->
+                <th>Результат, см</th>
+                <th>Оценка</th>
+                <th>Результат, с</th>
+                <th>Оценка</th>
+            </tr>
+        </thead>
+
+        <!-- tbody - данные таблицы. Здесь 3 строки, по 7 ячеек в каждой -->
+        <tbody>
+            <tr>
+                <td>Баутин Дима</td>
+                <td>168</td>
+                <td>56</td>
+                <td>197</td>
+                <td>5</td>
+                <td>220</td>
+                <td>5</td>
+            </tr>
+            <tr>
+                <td>Голубев Миша</td>
+                <td>159</td>
+                <td>48</td>
+                <td>178</td>
+                <td>4</td>
+                <td>263</td>
+                <td>4</td>
+            </tr>
+            <tr>
+                <td>Куликов Иван</td>
+                <td>164</td>
+                <td>60</td>
+                <td>159</td>
+                <td>3</td>
+                <td>306</td>
+                <td>3</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Иванов Боб - личная страница</title>
+
+    <!-- link - подключает внешний CSS-файл. rel="stylesheet" - это таблица стилей, href - путь к файлу -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- header - семантическая «шапка». id="top" даёт элементу уникальное имя для якоря #top -->
+    <header id="top">
+        <h1>Иванов Боб</h1>
+        <h2>Начинающий программист</h2>
+
+        <img src="https://img.freepik.com/premium-photo/information-laptop-reading-three-young-students-are-outside-university-outdoors_146671-109793.jpg?semt=ais_hybrid&w=740&q=80" 
+             alt="Трое студентов за ноутбуком">
+    </header>
+
+    <main>
+
+        <!-- section - смысловой раздел страницы -->
+        <section>
+            <h2>Обо мне</h2>
+            <p>Я - Боб, и я хочу стать <b>программистом!</b></p>
+            <p>Я уже зарегистрирован на 
+                <a href="https://github.com/" class="link">GitHub</a>,
+                а так же на 
+                <a href="https://leetcode.com/" class="link">LeetCode</a>!
+            </p>
+            <p>В будущем я хочу стать профессионалом в сфере <b>IT</b>.</p>
+        </section>
+
+        <!-- div - группировка. class="skills" вешает общий стиль на оба раздела сразу -->
+        <div class="skills">
+
+            <section>
+                <h2>Hard-скиллы</h2>
+                <ul>
+                    <li>Знание английского языка на уровне B2.</li>
+                    <li>Начальный уровень Python:
+                        <ol>
+                            <li>Базовые знания о синтаксисе, переменных;</li>
+                            <li>базовые знания о циклах while, for;</li>
+                            <li>базовые структуры данных.</li>
+                        </ol>  
+                    </li>
+                    <li>Пройдены дополнительные курсы по математическому анализу.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Soft-скиллы</h2>
+                <ul>
+                    <li>Готов обучаться.</li>
+                    <li>Положительно отношусь к работе в команде.</li>
+                    <li>Целеустремленный!</li>
+                </ul>
+            </section>
+
+        </div>
+
+        <!-- table - таблица. caption - заголовок таблицы, thead - шапка, tbody - данные, tr - строка, th - ячейка-заголовок, td - обычная ячейка -->
+        <section>
+            <h2>Образование и достижения</h2>
+            <table>
+                <caption>Мой путь после выпуска</caption>
+                <thead>
+                    <tr>
+                        <th>Год</th>
+                        <th>Что сделано</th>
+                        <th>Место</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2022-2026</td>
+                        <td>Бакалавриат по направлению «Программная инженерия»</td>
+                        <td>МГТУ им. Баумана</td>
+                    </tr>
+                    <tr>
+                        <td>2024</td>
+                        <td>Курс «Python для начинающих»</td>
+                        <td>ItProger</td>
+                    </tr>
+                    <tr>
+                        <td>2025</td>
+                        <td>Повышение квалификации «Основы алгоритмов и структур данных»</td>
+                        <td>Stepik</td>
+                    </tr>
+                    <tr>
+                        <td>2026</td>
+                        <td>Стажировка Python-разработчиком</td>
+                        <td>Яндекс</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Увлечения</h2>
+            <p>Занимаюсь большим теннисом, люблю гулять и проводить время с друзьями. 
+                Самостоятельно изучаю Python в 
+                <a href="https://www.youtube.com/playlist?list=PLDyJYA6aTY1lPWXBPk0gw6gR8fEtPDGKa">школе ItProger</a> 
+                на YouTube.
+            </p>
+        </section>
+
+        <!-- id="contacts" - якорь для ссылки "к контактам" -->
+        <section id="contacts">
+            <h2>Контакты</h2>
+            <p>Со мной можно связаться в:</p>
+            <ul>
+                <li><a href="https://web.telegram.org" class="link">Телеграм</a></li>
+                <li><a href="https://vk.ru" class="link">ВКонтакте</a></li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- footer - семантический «подвал». Ссылка "#top" работает благодаря id="top" у header -->
+    <footer>
+        <p><a href="#top">Наверх ↑</a></p>
+        <p>© Иванов Боб, 2026</p>
+    </footer>
+
+</body>
+
+</html>
