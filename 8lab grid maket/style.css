@@ -1,0 +1,134 @@
+/* Базовый сброс */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    padding: 20px;
+}
+
+/* Оформление всех блоков макета (как на картинке из задания) */
+.container > * {
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* --- 1. БОЛЬШИЕ ЭКРАНЫ (> 800px) --- */
+.container {
+    display: grid;
+    grid-template-areas:
+        "header header header"
+        "menu main right"
+        "footer footer footer";
+    grid-template-columns: 200px 1fr 200px;
+    grid-template-rows: auto 1fr auto;
+    
+    max-width: 75vw; /* 3/4 ширины экрана */
+    margin: 0 auto;
+    gap: 10px;
+    min-height: 80vh;
+}
+
+.header { grid-area: header; }
+.menu { grid-area: menu; }
+.main { grid-area: main; display: block; padding: 20px; } /* Переопределяем flex для main */
+.right { grid-area: right; }
+.footer { grid-area: footer; }
+
+/* --- Сетка для книг внутри Main --- */
+.books-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Две колонки для книг */
+    gap: 15px;
+    margin-top: 15px;
+}
+
+/* --- Карточка книги --- */
+.book-card {
+    border: 1px solid #ddd;
+    padding: 10px;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+.book-card__img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain; /* Картинка вписывается целиком */
+    margin-bottom: 10px;
+}
+
+.book-card__no-img {
+    height: 200px;
+    background: #eee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.book-card h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.book-card p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.book-card__footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto; /* Прижимает футер к низу */
+}
+
+.book-card__footer button {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+/* --- 2. СРЕДНИЕ ЭКРАНЫ (600px - 800px) --- */
+@media (min-width: 601px) and (max-width: 800px) {
+    .container {
+        max-width: 100%;
+        grid-template-areas:
+            "header header"
+            "menu menu"
+            "main right"
+            "footer footer";
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto 1fr auto;
+    }
+}
+
+/* --- 3. МАЛЕНЬКИЕ ЭКРАНЫ (< 600px) --- */
+@media (max-width: 600px) {
+    .container {
+        max-width: 100%;
+        grid-template-areas:
+            "header"
+            "menu"
+            "main"
+            "right"
+            "footer";
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto auto auto;
+    }
+    
+    /* На мобильных книги в один столбец */
+    .books-grid {
+        grid-template-columns: 1fr;
+    }
+}

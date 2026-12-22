@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практика - Flexbox макет</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Общая обертка для всей страницы. Делаем её флексом в колонку -->
+    <div class="wrapper">
+
+        <header class="header">
+            Text
+        </header>
+
+        <!-- Меню. Флекс в строку, элементы распределены равномерно -->
+        <nav class="nav">
+            <div class="nav-item">Item</div>
+            <div class="nav-item">Item</div>
+            <div class="nav-item">Item</div>
+            <div class="nav-item">Item</div>
+            <div class="nav-item">Item</div>
+            <div class="nav-item">Item</div>
+            <div class="nav-item">Item</div>
+        </nav>
+
+        <!-- Основная часть. Флекс в строку из 3 колонок -->
+        <main class="main-content">
+
+            <!-- Левая колонка. Внутри тоже флекс, но в колонку -->
+            <aside class="left-col">
+                <div class="box">Text text<br>text text<br>text text<br>text text</div>
+                <div class="box">
+                    List:
+                    <ul>
+                        <li>item</li>
+                        <li>item</li>
+                        <li>item</li>
+                    </ul>
+                </div>
+            </aside>
+
+            <!-- Центральная колонка (занимает все свободное место) -->
+            <div class="center-col">
+                Picture
+            </div>
+
+            <!-- Правая колонка. Внутри флекс в колонку -->
+            <aside class="right-col">
+                <div class="box">Text text<br>text text<br>text text<br>text text</div>
+                <div class="box">Link</div>
+            </aside>
+
+        </main>
+
+        <!-- Подвал -->
+        <footer class="footer">
+            <div class="footer-btn">Footer</div>
+        </footer>
+
+    </div>
+
+</body>
+</html>

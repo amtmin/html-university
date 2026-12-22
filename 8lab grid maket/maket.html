@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Адаптивный макет на Grid</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header class="header">Header</header>
+        <aside class="menu">Menu</aside>
+        
+        <main class="main">
+            <h2>Книги</h2>
+            <div class="books-grid">
+                <!-- Карточка 1 -->
+                <div class="book-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKq_cHUpla8d_EE8H2yITLXOvCvLxURo7Ovzfb2Xvu7m6AAi46vR-Wk1g&s=10" alt="Горе от ума" class="book-card__img">
+                    <h3>Горе от ума</h3>
+                    <p>А. С. Грибоедов</p>
+                    <div class="book-card__footer">
+                        <span>249₽</span>
+                        <button>В корзину</button>
+                    </div>
+                </div>
+
+                <!-- Карточка 2 (без картинки для простоты) -->
+                <div class="book-card">
+                    <div class="book-card__no-img">Нет фото</div>
+                    <h3>Преступление и наказание</h3>
+                    <p>Ф. М. Достоевский</p>
+                    <div class="book-card__footer">
+                        <span>399₽</span>
+                        <button>В корзину</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <aside class="right">Right</aside>
+        <footer class="footer">Footer</footer>
+    </div>
+
+</body>
+</html>

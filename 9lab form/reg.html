@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Форма регистрации</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Регистрация</h2>
+
+        <form action="#" method="POST">
+            
+            <!-- Группировка полей (fieldset + legend) -->
+            <fieldset>
+                <legend>Личные данные</legend>
+
+                <label for="email">Email*</label>
+                <input type="email" id="email" name="email" placeholder="Email" required>
+
+                <label for="password">Пароль*</label>
+                <input type="password" id="password" name="password" placeholder="Пароль" required>
+
+                <label for="username">Имя пользователя*</label>
+                <input type="text" id="username" name="username" placeholder="Username" required>
+            </fieldset>
+
+            <!-- Радиокнопки (выбор одного варианта) -->
+            <fieldset>
+                <legend>Пол</legend>
+                <label><input type="radio" name="gender" value="male" checked> Мужской</label>
+                <label><input type="radio" name="gender" value="female"> Женский</label>
+            </fieldset>
+
+            <!-- Чекбоксы (выбор нескольких вариантов) -->
+            <fieldset>
+                <legend>Интересы</legend>
+                <label><input type="checkbox" name="hobby" value="books"> Книги</label>
+                <label><input type="checkbox" name="hobby" value="music"> Музыка</label>
+                <label><input type="checkbox" name="hobby" value="sport"> Спорт</label>
+            </fieldset>
+
+            <!-- Выпадающий список (select) -->
+            <label for="country">Страна*</label>
+            <select id="country" name="country">
+                <option value="ru">Россия</option>
+                <option value="us">США</option>
+                <option value="de">Германия</option>
+            </select>
+
+            <!-- Многострочное поле (textarea) -->
+            <label for="about">О себе</label>
+            <textarea id="about" name="about" rows="3" placeholder="Расскажите о себе..."></textarea>
+
+            <!-- Кнопки отправки и сброса -->
+            <div class="buttons">
+                <button type="submit">Отправить</button>
+                <button type="reset">Сбросить</button>
+            </div>
+
+        </form>
+    </div>
+
+</body>
+</html>

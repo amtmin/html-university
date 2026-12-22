@@ -1,0 +1,233 @@
+body {
+    background-color: #f3faf4;
+    background-image: repeating-linear-gradient(
+        45deg,
+        rgba(168, 228, 160, 0.18) 0px,
+        rgba(168, 228, 160, 0.18) 2px,
+        transparent 2px,
+        transparent 18px
+    );
+    color: #2b3327;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 0;
+    padding: 0;
+}
+
+/* обнулил нижний отступ у h1, потому что в шапке теперь flex-контейнер */
+h1 {
+    color: #1E5945;
+    font-size: 36px;
+    margin: 0 0 4px 0;
+}
+
+h2 {
+    color: #1E5945;
+    font-size: 24px;
+    margin-top: 24px;
+    margin-bottom: 8px;
+}
+
+/* добавил стили для h3 в карточках увлечений */
+h3 {
+    color: #1E5945;
+    margin-top: 0;
+}
+
+p {
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+a {
+    color: #30BA8F;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+img {
+    width: 400px;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+    margin: 12px auto;
+    border: 3px solid #A8E4A0;
+}
+
+ul, ol {
+    margin: 8px 0;
+    padding-left: 24px;
+}
+
+li {
+    margin-bottom: 4px;
+}
+
+/* стили для шапки */
+#top {
+    text-align: center;
+    border-bottom: 3px solid #A8E4A0;
+    padding: 24px 16px;
+    background-color: rgba(168, 228, 160, 0.25);
+}
+
+/* сделал контейнер флексом, чтобы лого и меню стояли в ряд и разъехались по краям */
+.header-container {
+    display: flex;
+    justify-content: space-between; /* прижимает лого к левому краю, меню - к правому */
+    align-items: center;            /* выравнивает по центру по вертикали */
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* текст лого выровнял по левому краю, чтобы не был по центру */
+.logo {
+    text-align: left;
+}
+
+/* навигация тоже флекс, чтобы ссылки стояли в ряд */
+.main-nav {
+    display: flex;
+    gap: 16px;                      /* отступы между ссылками меню */
+}
+
+/* оформил ссылки меню как кнопки */
+.main-nav a {
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 4px;
+    background-color: #ffffff;
+    border: 1px solid #A8E4A0;
+}
+
+/* при наведении кнопки меню красятся */
+.main-nav a:hover {
+    background-color: #A8E4A0;
+    color: #1E5945;
+    text-decoration: none;
+}
+
+/* ограничил ширину контента и отцентрировал, чтобы на широком экране не было каши */
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* добавил отступы секциям, так как убрал их с main (теперь ширина ограничена) */
+main section {
+    padding: 0 20px;
+}
+
+/* флекс для скиллов - уже было в bob3, но подправил max-width под новую обертку */
+.skills {
+    background-color: rgba(168, 228, 160, 0.35);
+    border-left: 4px solid #30BA8F;
+    padding: 16px 20px;
+    margin: 20px auto;
+    border-radius: 6px;
+    display: flex;
+    gap: 24px;
+    max-width: 960px;
+}
+
+.skills section {
+    flex: 1;
+    padding: 0;
+}
+
+/* контейнер для карточек увлечений. разрешил переносить элементы на новую строку */
+.hobbies {
+    display: flex;
+    flex-wrap: wrap;                /* если не влезают - прыгают на новую строку */
+    gap: 16px;                      /* расстояние между карточками */
+    margin-top: 16px;
+}
+
+/* сами карточки */
+.hobby-card {
+    flex: 1 1 300px;                /* могут расти, сжиматься, базовый размер 300px */
+    background-color: rgba(168, 228, 160, 0.35);
+    border: 1px solid #A8E4A0;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+/* стили для плашек-ссылок */
+a.link {
+    background-color: #1E5945;
+    color: #ffffff;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+a.link:hover {
+    background-color: #30BA8F;
+    text-decoration: none;
+}
+
+/* стили для таблицы */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 20px auto;
+}
+
+caption {
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 8px;
+    text-align: left;
+    color: #1E5945;
+}
+
+th {
+    border: 1px solid #1E5945;
+    padding: 10px;
+    background-color: #1E5945;
+    color: #ffffff;
+    text-align: left;
+}
+
+td {
+    border: 1px solid #A8E4A0;
+    padding: 10px;
+    text-align: left;
+}
+
+tbody tr:nth-child(even) {
+    background-color: rgba(168, 228, 160, 0.25);
+}
+
+/* подвал сделал флексом, чтобы копирайт был слева, а кнопка "наверх" - справа */
+footer {
+    color: #343B29;
+    font-size: 14px;
+    padding: 16px 20px;
+    border-top: 2px solid #A8E4A0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1000px;
+    margin: 32px auto 0 auto;
+}
+
+/* стили для кнопки "наверх" */
+.up-link {
+    font-weight: bold;
+    background-color: #A8E4A0;
+    color: #1E5945;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+.up-link:hover {
+    background-color: #30BA8F;
+    color: #ffffff;
+    text-decoration: none;
+}

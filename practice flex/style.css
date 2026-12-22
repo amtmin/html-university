@@ -1,0 +1,102 @@
+/* базовые стили для сброса отступов и красивого шрифта */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e0e0e0; /* фон за пределами страницы, чтобы видеть границы */
+    padding: 20px;
+}
+
+/* обертка всей страницы */
+.wrapper {
+    max-width: 800px;
+    margin: 0 auto; /* центрируем по горизонтали */
+    background-color: #f0f0f0;
+    /* делаем флекс-контейнер колонкой, чтобы шапка, меню, контент и футер шли друг под другом */
+    display: flex;
+    flex-direction: column; 
+}
+
+/* шапка */
+.header {
+    background-color: #d0d0d0;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+}
+
+/* навигация */
+.nav {
+    background-color: #a0a0a0;
+    padding: 10px;
+    /* делаем горизонтальный флекс для пунктов меню */
+    display: flex;
+    justify-content: space-between; /* распределяем пункты меню равномерно по ширине */
+    gap: 5px; /* небольшой отступ на всякий случай */
+}
+
+.nav-item {
+    background-color: #888888;
+    flex: 1; /* каждый пункт меню растягивается на равную долю */
+    text-align: center;
+    padding: 8px;
+    font-size: 14px;
+}
+
+/* основная часть (3 колонки) */
+.main-content {
+    /* делаем горизонтальный флекс для колонок */
+    display: flex;
+    gap: 20px; /* отступы между колонками */
+    padding: 20px;
+}
+
+/* левая и правая колонки */
+.left-col, .right-col {
+    width: 150px; 
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* вернули отступ между блоками */
+    /* Убираем justify-content: space-between, чтобы блоки были прижаты к верху */
+}
+/* центральная колонка */
+.center-col {
+    /* занимает всё оставшееся свободное место */
+    flex: 1; 
+    background-color: #a0a0a0;
+    display: flex;
+    justify-content: center; /* центрируем текст по горизонтали */
+    align-items: center;     /* центрируем текст по вертикали */
+    font-size: 20px;
+    min-height: 300px; /* задаем минимальную высоту, чтобы блок не схлопнулся */
+}
+
+/* стили для серых блоков внутри колонок */
+.box {
+    background-color: #b0b0b0;
+    padding: 10px;
+    font-size: 14px;
+}
+
+.box ul {
+    padding-left: 20px; /* отступ для маркеров списка */
+    margin-top: 5px;
+}
+
+/* подвал */
+.footer {
+    background-color: #d0d0d0;
+    padding: 20px;
+    /* центрируем кнопку с помощью флекса */
+    display: flex;
+    justify-content: center;
+}
+
+.footer-btn {
+    background-color: #888888;
+    padding: 10px 20px;
+}

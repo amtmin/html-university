@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: grid;
+    
+    /* 
+       МАТРИЦА: 4 колонки и 3 строки.
+       Строка 1: A(2) + B(2)
+       Строка 2: A(2) + D(1) + C(1)
+       Строка 3: A(2) + E(1) + C(1)
+    */
+    grid-template-areas: 
+        "A A B B"
+        "A A D C"
+        "A A E C";
+    
+    /* 
+       ВАЖНО: здесь должно быть ровно 4 значения, 
+       так как в матрице по 4 символа в строке!
+       A - 2 доли, D - 1 доля, B/C - 1 доля.
+       Итого: 2fr + 1fr + 1fr = 4fr (распределится поровну)
+    */
+    grid-template-columns: 2fr 1fr 1fr 1fr; 
+    grid-template-rows: repeat(3, 80px);
+    
+    /* Оформление */
+    width: 800px;
+    margin: 40px auto;
+    border: 2px solid rgb(80, 145, 27);
+    border-radius: 5px;
+    padding: 5px;
+}
+
+/* Общие стили для всех ячеек */
+.container div {
+    border: 1px dashed;
+    border-radius: 10px;
+    background-color: rgba(82, 29, 179, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-family: sans-serif;
+    font-size: 20px;
+}
+
+/* Привязка */
+.A { grid-area: A; }
+.B { grid-area: B; }
+.C { grid-area: C; }
+.D { grid-area: D; }
+.E { grid-area: E; }

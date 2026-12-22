@@ -1,0 +1,198 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f0e9;
+  color: #2f2a26;
+  padding: 40px 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 45px;
+  font-size: 28px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.item {
+  width: 240px;
+  text-align: center;
+}
+
+.item.wide {
+  width: 420px;
+}
+
+.item p {
+  margin-top: 45px;
+  font-size: 15px;
+  color: #6b635b;
+}
+
+.item.wide p {
+  margin-top: 35px;
+}
+
+.item.combo-item p {
+  margin-top: 45px;
+}
+
+.box {
+  width: 160px;
+  height: 160px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: #5e7284;
+  color: #f5f1e8;
+  font-size: 16px;
+}
+
+/* animation: имя время функция повтор */
+
+/* rotate. вращение вокруг оси */
+.rotate {
+  animation: rotate 3s linear infinite;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* background-color по кадрам */
+.color-change {
+  animation: color-change 5s linear infinite;
+}
+
+@keyframes color-change {
+  0% {
+    background-color: #a55b4b;
+  }
+  33% {
+    background-color: #7b6478;
+  }
+  66% {
+    background-color: #5e7284;
+  }
+  100% {
+    background-color: #a55b4b;
+  }
+}
+
+/* scale. пульсация */
+.pulse {
+  background: #d8c2a3;
+  color: #2f2a26;
+  animation: pulse 1.6s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.25);
+  }
+}
+
+/* left. блок едет по дорожке, alternate возвращает обратно */
+.track {
+  position: relative;
+  width: 100%;
+  height: 170px;
+  border-bottom: 4px dotted #b5aea4;
+}
+
+.move {
+  position: absolute;
+  top: 0;
+  left: 0;
+  margin: 0;
+  background: #4a5344;
+  animation: move 4s ease-in-out infinite alternate;
+}
+
+@keyframes move {
+  from {
+    left: 0;
+  }
+  to {
+    left: calc(100% - 160px);
+  }
+}
+
+/* combo. движение+поворот+цвет */
+.combo {
+  background: #7c8b6a;
+  animation: combo 3.5s ease-in-out infinite;
+}
+
+@keyframes combo {
+  0% {
+    transform: translateX(-90px) rotate(0deg);
+    background-color: #7c8b6a;
+  }
+  50% {
+    transform: translateX(90px) rotate(-15deg);
+    background-color: #4a5344;
+  }
+  100% {
+    transform: translateX(-90px) rotate(0deg);
+    background-color: #7c8b6a;
+  }
+}
+
+/* 3 точки прыгают из-за animation-delay */
+.loader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  height: 160px;
+}
+
+.loader span {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #5e7284;
+  animation: bounce 1.1s ease-in-out infinite;
+}
+
+.loader span:nth-child(2) {
+  animation-delay: 0.18s;
+}
+
+.loader span:nth-child(3) {
+  animation-delay: 0.36s;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+    background-color: #5e7284;
+  }
+  50% {
+    transform: translateY(-32px);
+    background-color: #a55b4b;
+  }
+}

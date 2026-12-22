@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Иванов Боб - личная страница</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- header - шапка. внутри теперь есть контейнер для flex-меню -->
+    <header id="top">
+        <!-- новый контейнер, чтобы разнести лого и навигацию по краям -->
+        <div class="header-container">
+            <div class="logo">
+                <h1>Иванов Боб</h1>
+                <h2>Начинающий программист</h2>
+            </div>
+            <!-- навигация по странице. ссылки работают как якоря на id секций -->
+            <nav class="main-nav">
+                <a href="#about">Обо мне</a>
+                <a href="#skills">Скиллы</a>
+                <a href="#education">Образование</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+        </div>
+        
+        <img src="https://img.freepik.com/premium-photo/information-laptop-reading-three-young-students-are-outside-university-outdoors_146671-109793.jpg?semt=ais_hybrid&w=740&q=80" 
+             alt="Трое студентов за ноутбуком">
+    </header>
+
+    <main>
+
+        <!-- id="about" - якорь, чтобы ссылка из меню прыгала сюда -->
+        <section id="about">
+            <h2>Обо мне</h2>
+            <p>Я - Боб, и я хочу стать <b>программистом!</b></p>
+            <p>Я уже зарегистрирован на 
+                <a href="https://github.com/" class="link">GitHub</a>,
+                а так же на 
+                <a href="https://leetcode.com/" class="link">LeetCode</a>!
+            </p>
+            <p>В будущем я хочу стать профессионалом в сфере <b>IT</b>.</p>
+        </section>
+
+        <!-- id="skills" - якорь для меню -->
+        <div class="skills" id="skills">
+
+            <section>
+                <h2>Hard-скиллы</h2>
+                <ul>
+                    <li>Знание английского языка на уровне B2.</li>
+                    <li>Начальный уровень Python:
+                        <ol>
+                            <li>Базовые знания о синтаксисе, переменных;</li>
+                            <li>базовые знания о циклах while, for;</li>
+                            <li>базовые структуры данных.</li>
+                        </ol>  
+                    </li>
+                    <li>Пройдены дополнительные курсы по математическому анализу.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Soft-скиллы</h2>
+                <ul>
+                    <li>Готов обучаться.</li>
+                    <li>Положительно отношусь к работе в команде.</li>
+                    <li>Целеустремленный!</li>
+                </ul>
+            </section>
+
+        </div>
+
+        <!-- id="education" - якорь для меню -->
+        <section id="education">
+            <h2>Образование и достижения</h2>
+            <table>
+                <caption>Мой путь после выпуска</caption>
+                <thead>
+                    <tr>
+                        <th>Год</th>
+                        <th>Что сделано</th>
+                        <th>Место</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2022-2026</td>
+                        <td>Бакалавриат по направлению «Программная инженерия»</td>
+                        <td>МГТУ им. Баумана</td>
+                    </tr>
+                    <tr>
+                        <td>2024</td>
+                        <td>Курс «Python для начинающих»</td>
+                        <td>ItProger</td>
+                    </tr>
+                    <tr>
+                        <td>2025</td>
+                        <td>Повышение квалификации «Основы алгоритмов и структур данных»</td>
+                        <td>Stepik</td>
+                    </tr>
+                    <tr>
+                        <td>2026</td>
+                        <td>Стажировка Python-разработчиком</td>
+                        <td>Яндекс</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Увлечения</h2>
+            <!-- обернул увлечения в контейнер, чтобы сделать из них карточки -->
+            <div class="hobbies">
+                <div class="hobby-card">
+                    <h3>Большой теннис</h3>
+                    <p>Играю каждые выходные. Помогает держать себя в форме и отвлекаться от кода.</p>
+                </div>
+                <div class="hobby-card">
+                    <h3>Прогулки с друзьями</h3>
+                    <p>Люблю гулять по парку и обсуждать новые технологии и проекты.</p>
+                </div>
+                <div class="hobby-card">
+                    <h3>Видео на YouTube</h3>
+                    <p>Самостоятельно изучаю Python в <a href="https://www.youtube.com/playlist?list=PLDyJYA6aTY1lPWXBPk0gw6gR8fEtPDGKa">школе ItProger</a>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- id="contacts" - якорь для меню -->
+        <section id="contacts">
+            <h2>Контакты</h2>
+            <p>Со мной можно связаться в:</p>
+            <ul>
+                <li><a href="https://web.telegram.org" class="link">Телеграм</a></li>
+                <li><a href="https://vk.ru" class="link">ВКонтакте</a></li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- footer - теперь это flex-контейнер, чтобы разнести копирайт и кнопку -->
+    <footer>
+        <p>© Иванов Боб, 2026</p>
+        <a href="#top" class="up-link">Наверх ↑</a>
+    </footer>
+
+</body>
+
+</html>

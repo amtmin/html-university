@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Иванов Боб - личная страница</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header id="top">
+        <div class="header-container">
+            <div class="hero-text">
+                <p class="hero-label">Личная страница</p>
+                <h1>Иванов Боб</h1>
+                <h2>Начинающий программист</h2>
+                <nav class="hero-links" aria-label="Мои профили">
+                    <a href="https://github.com/">GitHub</a>
+                    <a href="https://leetcode.com/">LeetCode</a>
+                    <a href="https://web.telegram.org">Telegram</a>
+                    <a href="https://vk.ru">ВКонтакте</a>
+                </nav>
+            </div>
+
+            <img class="hero-photo" src="images/hero.jpg" alt="Молодой человек с ноутбуком">
+        </div>
+    </header>
+
+    <main>
+
+        <section class="col-4 col-s-6" id="about">
+            <h2>Обо мне</h2>
+            <p class="lead">Я — Боб, и я хочу стать <b>программистом!</b></p>
+            <p>Я уже зарегистрирован на
+                <a href="https://github.com/" class="link">GitHub</a>,
+                а также на
+                <a href="https://leetcode.com/" class="link">LeetCode</a>!
+            </p>
+            <p>В будущем я хочу стать профессионалом в сфере <b>IT</b>.</p>
+        </section>
+
+        <section class="col-4 col-s-6" id="skills">
+            <h2>Hard-скиллы</h2>
+            <ul class="skill-list">
+                <li>Знание английского языка на уровне <strong>B2</strong>.</li>
+                <li>Начальный уровень Python:
+                    <ul class="tags">
+                        <li>синтаксис и переменные</li>
+                        <li>циклы while и for</li>
+                        <li>структуры данных</li>
+                    </ul>
+                </li>
+                <li>Пройдены дополнительные курсы по математическому анализу.</li>
+            </ul>
+        </section>
+
+        <section class="col-4 col-s-6">
+            <h2>Soft-скиллы</h2>
+            <ul class="soft-list">
+                <li>Готов обучаться.</li>
+                <li>Положительно отношусь к работе в команде.</li>
+                <li>Целеустремленный!</li>
+            </ul>
+        </section>
+
+        <section class="col-4 col-s-6" id="education">
+            <h2>Образование и достижения</h2>
+            <p class="section-note">Мой путь после выпуска</p>
+            <ul class="timeline">
+                <li>
+                    <span class="year">2022–2026</span>
+                    <div>
+                        <h3>Бакалавриат по направлению «Программная инженерия»</h3>
+                        <p>МГТУ им. Баумана</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="year">2024</span>
+                    <div>
+                        <h3>Курс «Python для начинающих»</h3>
+                        <p>ItProger</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="year">2025</span>
+                    <div>
+                        <h3>Повышение квалификации «Основы алгоритмов и структур данных»</h3>
+                        <p>Stepik</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="year">2026</span>
+                    <div>
+                        <h3>Стажировка Python-разработчиком</h3>
+                        <p>Яндекс</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <section class="col-4 col-s-6" id="hobbies">
+            <h2>Увлечения</h2>
+            <div class="hobbies">
+                <article class="hobby-card">
+                    <img src="images/tennis.jpg" alt="Большой теннис">
+                    <div>
+                        <h3>Большой теннис</h3>
+                        <p>Играю каждые выходные. Помогает держать себя в форме и отвлекаться от кода.</p>
+                    </div>
+                </article>
+                <article class="hobby-card">
+                    <img src="images/friends.jpg" alt="Прогулка с друзьями">
+                    <div>
+                        <h3>Прогулки с друзьями</h3>
+                        <p>Люблю гулять по парку и обсуждать новые технологии и проекты.</p>
+                    </div>
+                </article>
+                <article class="hobby-card">
+                    <img src="images/code.jpg" alt="Работа за ноутбуком">
+                    <div>
+                        <h3>Видео на YouTube</h3>
+                        <p>Самостоятельно изучаю Python в <a href="https://www.youtube.com/playlist?list=PLDyJYA6aTY1lPWXBPk0gw6gR8fEtPDGKa">школе ItProger</a>.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="col-4 col-s-6 contacts-card" id="contacts">
+            <h2>Контакты</h2>
+            <p>Со мной можно связаться в:</p>
+            <div class="social-links">
+                <a class="social-link" href="https://web.telegram.org">
+                    <span>TG</span>
+                    Телеграм
+                </a>
+                <a class="social-link" href="https://vk.ru">
+                    <span>VK</span>
+                    ВКонтакте
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© Иванов Боб, 2026</p>
+        <a href="#top" class="up-link">Наверх ↑</a>
+    </footer>
+
+</body>
+
+</html>
